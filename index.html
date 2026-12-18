@@ -120,10 +120,21 @@
     main { flex: 1; padding: 2rem 0 3.5rem; }
     .hero-compact {
       display: flex; align-items: center; justify-content: space-between; gap: 1.5rem;
-      flex-wrap: wrap; margin-bottom: 1.75rem;
+      flex-wrap: wrap; margin-bottom: 1.5rem;
       background: var(--surface); border: 1px solid var(--border); border-radius: 1rem;
       padding: 1.5rem 1.75rem; box-shadow: var(--shadow);
     }
+    .pillars-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; margin-bottom: 1.65rem; }
+    @media (max-width: 960px) { .pillars-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .pillars-strip { grid-template-columns: 1fr; } }
+    .pillar-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 0.85rem;
+      padding: 0.9rem 1rem; display: flex; gap: 0.7rem; align-items: flex-start;
+    }
+    .pillar-card i { color: var(--cyan); font-size: 1.1rem; margin-top: 0.2rem; }
+    html[data-theme="light"] .pillar-card i { color: var(--blue); }
+    .pillar-card h4 { font-size: 0.9rem; margin-bottom: 0.15rem; }
+    .pillar-card p { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
     .hero-compact h1 { font-size: clamp(1.6rem, 3vw, 2.35rem); line-height: 1.15; margin-bottom: 0.5rem; }
     .grad { background: linear-gradient(120deg, var(--cyan), var(--blue), var(--indigo)); -webkit-background-clip: text; color: transparent; }
     .hero-compact p { color: var(--text-soft); font-size: 0.96rem; max-width: 62ch; }
@@ -322,6 +333,13 @@
       </div>
     </section>
 
+    <section class="pillars-strip">
+      <div class="pillar-card"><i class="fas fa-cubes"></i><div><h4>32 Python Packages</h4><p>Production w* connectors, pipelines, Kafka DLQ &amp; Zero-Trust security.</p></div></div>
+      <div class="pillar-card"><i class="fas fa-brain"></i><div><h4>14 FastMCP Servers</h4><p>Native LLM toolchains for Claude, Cursor &amp; Antigravity agents.</p></div></div>
+      <div class="pillar-card"><i class="fas fa-code"></i><div><h4>5 VS Code Extensions</h4><p>Visual DAG IDEs, DB explorers, MLOps &amp; wPokemon companion.</p></div></div>
+      <div class="pillar-card"><i class="fas fa-graduation-cap"></i><div><h4>26 Research Preprints</h4><p>CERN/Zenodo DOIs in Forensic XAI, Conformal Prediction &amp; LTL.</p></div></div>
+    </section>
+
     <!-- TAB 0: 4 ANIMATED SOLAR SYSTEM UNIVERSES -->
     <section id="tab-universes" class="tab-panel active">
       <div class="solar-ctrl-bar">
@@ -453,6 +471,18 @@
         </div>
       </div>
       <div id="mcpsGrid" class="grid-3"></div>
+      <div class="card" style="margin-top:1.5rem;">
+        <div class="card-top"><span class="tag green">Agent Integration</span><span class="tag">Claude · Cursor · Antigravity</span></div>
+        <h3>Drop-In FastMCP Client Configuration</h3>
+        <p>Connect any AI coding agent to the w* MCP ecosystem with zero boilerplate:</p>
+        <pre class="cmd-chip" style="padding:0.9rem 1rem;margin-top:0.5rem;">{
+  "mcpServers": {
+    "wpipe-mcp": { "command": "uvx", "args": ["wpipe-mcp"] },
+    "wpostgresql-mcp": { "command": "uvx", "args": ["wpostgresql-mcp"] },
+    "wyoloservice2-mcp": { "command": "uvx", "args": ["wyoloservice2-mcp"] }
+  }
+}</pre>
+      </div>
     </section>
 
     <!-- TAB 3: VS CODE EXTENSIONS -->
@@ -466,12 +496,12 @@
       <div id="extsGrid" class="grid-2"></div>
     </section>
 
-    <!-- TAB 4: MAIN PROJECTS -->
+    <!-- TAB 4: MAIN PROJECTS & RESEARCH -->
     <section id="tab-projects" class="tab-panel">
       <div class="panel-head">
         <div>
-          <h2>Main Flagship Projects (2)</h2>
-          <p>End-to-end enterprise platforms built on top of the w* ecosystem.</p>
+          <h2>Main Flagship Projects &amp; Scientific Research</h2>
+          <p>End-to-end enterprise platforms built on top of the w* ecosystem, backed by peer-indexed AI research.</p>
         </div>
       </div>
       <div class="grid-2">
@@ -482,9 +512,9 @@
           </div>
           <h3>WPipe Studio</h3>
           <p>
-            Visual DAG &amp; Blockly orchestration studio for building, debugging, and monitoring typed <code>wpipe</code> pipelines with real-time execution telemetry, step scaffolding, and VS Code integration.
+            Visual DAG &amp; Blockly orchestration studio for building, debugging, and monitoring typed <code>wpipe</code> pipelines with real-time execution telemetry, step scaffolding, timeout/retry decorators, and native VS Code integration.
           </p>
-          <div class="cmd-chip">pip install wpipe wpipe-api wpipe-steps</div>
+          <div class="cmd-chip">pip install wpipe wpipe-api wpipe-steps wpipe-plugins</div>
           <div class="card-actions">
             <a class="btn-link primary" href="https://pypi.org/project/wpipe/" target="_blank" rel="noopener">View WPipe on PyPI</a>
             <a class="btn-link" href="https://github.com/wisrovi" target="_blank" rel="noopener">GitHub</a>
@@ -506,6 +536,21 @@
             <a class="btn-link" href="https://github.com/wisrovi" target="_blank" rel="noopener">GitHub</a>
           </div>
         </article>
+      </div>
+
+      <div class="card" style="margin-top:1.25rem;">
+        <div class="card-top">
+          <span class="tag">Scientific Research &amp; Ph.D. Track</span>
+          <span class="tag green">26 Preprints · CERN / Zenodo DOIs</span>
+        </div>
+        <h3>Causal AI, Forensic Explainable AI (XAI) &amp; Formal Verification</h3>
+        <p>
+          Active scientific research bridging distributed MLOps engineering with formal mathematical guarantees—covering <strong>Eigen-CAM XAI deletion/insertion audits</strong>, <strong>Conformal Prediction</strong> uncertainty bounds, and <strong>Linear Temporal Logic (LTL) Agentic Verification</strong>.
+        </p>
+        <div class="card-actions" style="margin-top:0.35rem;">
+          <a class="btn-link primary" href="https://orcid.org/0009-0005-0710-1861" target="_blank" rel="noopener">ORCID Profile (0009-0005-0710-1861)</a>
+          <a class="btn-link" href="https://github.com/wisrovi" target="_blank" rel="noopener">Research Repositories</a>
+        </div>
       </div>
     </section>
 

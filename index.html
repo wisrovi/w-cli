@@ -1904,6 +1904,20 @@
             background: #f1f5f9; color: #0f172a; border-color: rgba(15,23,42,0.15);
         }
 
+    
+        .nav-content { gap: 0.75rem; }
+        .nav-logo { font-size: 1.45rem; white-space: nowrap; }
+        .nav-right { display: flex; align-items: center; gap: 0.5rem; flex-wrap: nowrap; }
+        .nav-links { gap: 0.35rem !important; align-items: center; flex-wrap: nowrap; }
+        .nav-links a.tab-link { font-size: 0.84rem; padding: 0.32rem 0.6rem; white-space: nowrap; }
+        .btn-subweb {
+            display: inline-flex; align-items: center; gap: 0.35rem;
+            padding: 0.48rem 0.85rem; border-radius: 0.55rem; font-size: 0.8rem; font-weight: 700;
+            text-decoration: none; color: #0f172a; background: linear-gradient(135deg, #00f2fe, #38bdf8);
+            box-shadow: 0 4px 12px rgba(0, 242, 254, 0.25); transition: transform 0.15s ease;
+        }
+        .btn-subweb:hover { transform: translateY(-1px); }
+
     </style>
 </head>
 <body>
@@ -1923,11 +1937,11 @@
                 </a>
                 <div class="nav-right">
                     <ul class="nav-links">
-                        <li><a class="tab-link active" data-tab="universes" onclick="switchSiteTab('universes')" data-i18n="nav_universes">4 Universes</a></li>
-                        <li><a class="tab-link" data-tab="libraries" onclick="switchSiteTab('libraries')" data-i18n="nav_libraries">34 Tools & Packages</a></li>
-                        <li><a class="tab-link" data-tab="extensions" onclick="switchSiteTab('extensions')" data-i18n="nav_extensions">VS Code Extensions</a></li>
-                        <li><a class="tab-link" data-tab="projects" onclick="switchSiteTab('projects')" data-i18n="nav_projects">Main Projects</a></li>
-                        <li><a class="tab-link" data-tab="research" onclick="switchSiteTab('research')" data-i18n="nav_academic">Research & Papers</a></li>
+                        <li><a class="tab-link active" data-tab="universes" onclick="switchSiteTab('universes')" data-i18n="nav_universes">Universes</a></li>
+                        <li><a class="tab-link" data-tab="libraries" onclick="switchSiteTab('libraries')" data-i18n="nav_libraries">Packages</a></li>
+                        <li><a class="tab-link" data-tab="extensions" onclick="switchSiteTab('extensions')" data-i18n="nav_extensions">Extensions</a></li>
+                        <li><a class="tab-link" data-tab="projects" onclick="switchSiteTab('projects')" data-i18n="nav_projects">Projects</a></li>
+                        <li><a class="tab-link" data-tab="research" onclick="switchSiteTab('research')" data-i18n="nav_academic">Research</a></li>
                         <li><a class="tab-link" data-tab="contact" onclick="switchSiteTab('contact')" data-i18n="nav_contact">Contact</a></li>
                     </ul>
 
@@ -2247,7 +2261,7 @@
                             <span class="sun-sub">PLATFORMS</span>
                         </a>
                         <div class="orbit orbit-mcp-1" style="border-color:rgba(59,130,246,0.35);">
-                            <a href="#" onclick="switchSiteTab('projects');return false;" class="planet" style="top:-29px;width:66px;height:66px;background:linear-gradient(135deg,#6366f1,#4338ca);"><i class="fas fa-project-diagram"></i><span>WPipe Studio</span></a>
+                            <a href="https://wpipe-studio.wisrovi.dev/" target="_blank" class="planet" style="top:-29px;width:66px;height:66px;background:linear-gradient(135deg,#6366f1,#4338ca);"><i class="fas fa-project-diagram"></i><span>WPipe Studio</span></a>
                             <a href="https://neuralforge.wisrovi.dev/" target="_blank" class="planet" style="bottom:-29px;width:66px;height:66px;background:linear-gradient(135deg,#f59e0b,#ea580c);"><i class="fas fa-brain"></i><span>NeuralForge</span></a>
                         </div>
                     </div>
@@ -3043,6 +3057,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wpipe/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wpipe.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3069,6 +3084,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wkafka/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wkafka.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3173,6 +3189,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wpostgresql/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wpostgresql.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3225,6 +3242,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wsqlite/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wsqlite.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3303,6 +3321,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wauth/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wauth.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3329,6 +3348,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wFabricSecurity/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wfabricsecurity.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3381,6 +3401,7 @@ pipeline.set_steps([
                             <a href="https://pypi.org/project/wclickhouse/" target="_blank" class="btn-pypi">
                                 <i class="fab fa-python"></i> <span data-i18n="pypi_view_pkg">PyPI Package</span>
                             </a>
+                            <a href="https://wclickhouse.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -3931,7 +3952,7 @@ pipeline.set_steps([
                         <h3 style="margin:0.8rem 0 0.4rem;">WPipe Studio (VS Code)</h3>
                         <p data-i18n="ext_wpipe_desc">Interactive node &amp; Blockly canvas IDE for building, validating, and debugging typed wpipe pipelines inside VS Code.</p>
                     </div>
-                    <div><a href="https://github.com/wisrovi" target="_blank" class="btn btn-secondary" style="padding:0.5rem 1rem;font-size:0.85rem;">GitHub</a></div>
+                    <div style="display:flex;gap:0.6rem;flex-wrap:wrap;"><a href="https://wpipe-studio.wisrovi.dev/" target="_blank" class="btn btn-primary" style="padding:0.5rem 1rem;font-size:0.85rem;">wpipe-studio.wisrovi.dev</a><a href="https://github.com/wisrovi" target="_blank" class="btn btn-secondary" style="padding:0.5rem 1rem;font-size:0.85rem;">GitHub</a></div>
                 </div>
                 <div class="ext-card">
                     <div>
@@ -4722,9 +4743,9 @@ pipeline.set_steps([
             }
             if (typeof translations !== 'undefined') {
                 Object.assign(translations.en, {
-                    nav_universes: '4 Universes',
-                    nav_extensions: 'VS Code Extensions',
-                    nav_projects: 'Main Projects',
+                    nav_universes: 'Universes',
+                    nav_extensions: 'Extensions',
+                    nav_projects: 'Projects',
                     nav_contact: 'Contact',
                     u_ext_badge: 'VSCODE UNIVERSE',
                     u_ext_title: 'VS Code Extensions (5)',
@@ -4740,9 +4761,9 @@ pipeline.set_steps([
                     contact_send_btn: 'Copy Message & Open LinkedIn'
                 });
                 Object.assign(translations.es, {
-                    nav_universes: '4 Universos',
-                    nav_extensions: 'Extensiones VS Code',
-                    nav_projects: 'Proyectos Principales',
+                    nav_universes: 'Universos',
+                    nav_extensions: 'Extensiones',
+                    nav_projects: 'Proyectos',
                     nav_contact: 'Contáctame',
                     u_ext_badge: 'UNIVERSO VSCODE',
                     u_ext_title: 'Extensiones de VS Code (5)',

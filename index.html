@@ -28,6 +28,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -202,6 +203,86 @@
 
     footer { border-top: 1px solid var(--border); padding: 1.75rem 0; color: var(--muted); font-size: 0.84rem; }
     .footer-wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+
+    /* 4-Universe Animated Solar Systems */
+    .solar-ctrl-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem; }
+    .solar-ctrl-btn {
+      background: var(--surface); border: 1px solid rgba(0, 242, 254, 0.35); color: var(--cyan);
+      padding: 0.45rem 1rem; border-radius: 99px; font-size: 0.83rem; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 0.45rem;
+    }
+    html[data-theme="light"] .solar-ctrl-btn { color: var(--blue); border-color: rgba(59,130,246,0.4); }
+    .quad-solar-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    @media (max-width: 1020px) { .quad-solar-grid { grid-template-columns: 1fr; } }
+    .solar-universe-wrapper {
+      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.92), rgba(2, 6, 23, 0.96));
+      border: 1px solid var(--border); border-radius: 1.35rem; padding: 1.5rem 1rem;
+      display: flex; flex-direction: column; align-items: center; overflow: hidden;
+    }
+    .universe-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.28rem 0.75rem;
+      border-radius: 99px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 0.5rem;
+    }
+    .badge-core-sol { background: rgba(245, 158, 11, 0.16); color: #fef08a; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-mcp-sol { background: rgba(139, 92, 246, 0.16); color: #ddd6fe; border: 1px solid rgba(139, 92, 246, 0.4); }
+    .badge-ext-sol { background: rgba(16, 185, 129, 0.16); color: #a7f3d0; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-proj-sol { background: rgba(59, 130, 246, 0.16); color: #bfdbfe; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .universe-title { font-size: 1.2rem; font-weight: 800; color: #fff; text-align: center; margin-bottom: 0.25rem; }
+    .universe-sub { color: #94a3b8; font-size: 0.82rem; text-align: center; max-width: 42ch; margin-bottom: 1rem; }
+
+    .solar-stage {
+      position: relative; width: 460px; height: 460px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: center;
+    }
+    @media (max-width: 540px) { .solar-stage { transform: scale(0.72); margin: -60px auto; } }
+    .solar-sun {
+      width: 108px; height: 108px; border-radius: 50%;
+      background: radial-gradient(circle, #fef08a 0%, #f59e0b 55%, #b45309 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      box-shadow: 0 0 42px rgba(245, 158, 11, 0.8), 0 0 75px rgba(239, 68, 68, 0.3);
+      z-index: 25; text-decoration: none; color: #0f172a; font-weight: 900; text-align: center; transition: transform 0.3s;
+    }
+    .solar-sun:hover { transform: scale(1.1); }
+    .solar-sun .sun-title { font-size: 1.05rem; line-height: 1.1; }
+    .solar-sun .sun-sub { font-size: 0.54rem; text-transform: uppercase; letter-spacing: 0.8px; font-weight: 800; opacity: 0.85; }
+    .mcp-sun {
+      background: radial-gradient(circle, #ddd6fe 0%, #8b5cf6 55%, #4c1d95 100%);
+      box-shadow: 0 0 42px rgba(139, 92, 246, 0.8), 0 0 70px rgba(6, 182, 212, 0.35);
+      color: #fff; border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    .ext-sun {
+      background: radial-gradient(circle, #a7f3d0 0%, #10b981 55%, #065f46 100%);
+      box-shadow: 0 0 42px rgba(16, 185, 129, 0.8), 0 0 70px rgba(59, 130, 246, 0.35);
+      color: #fff; border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    .proj-sun {
+      background: radial-gradient(circle, #bfdbfe 0%, #3b82f6 55%, #1e3a8a 100%);
+      box-shadow: 0 0 42px rgba(59, 130, 246, 0.8), 0 0 70px rgba(0, 242, 254, 0.35);
+      color: #fff; border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    .orbit {
+      position: absolute; border-radius: 50%; border: 1px dashed rgba(255, 255, 255, 0.16);
+      display: flex; align-items: center; justify-content: center; animation: rotateOrbit infinite linear;
+    }
+    .orbit.paused, .orbit.paused .planet { animation-play-state: paused !important; }
+    .orbit-s1 { width: 210px; height: 210px; animation-duration: 22s; }
+    .orbit-s2 { width: 330px; height: 330px; animation-duration: 36s; animation-direction: reverse; }
+    .orbit-s3 { width: 435px; height: 435px; animation-duration: 52s; }
+    @keyframes rotateOrbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes counterRotate { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
+    .planet {
+      position: absolute; width: 54px; height: 54px; border-radius: 50%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: #fff; text-decoration: none; font-size: 0.68rem; font-weight: 700;
+      border: 2px solid rgba(255, 255, 255, 0.28); box-shadow: 0 4px 14px rgba(0,0,0,0.5);
+      animation: counterRotate infinite linear; z-index: 10; transition: transform 0.25s;
+    }
+    .planet span { font-size: 0.56rem; max-width: 48px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .planet i { font-size: 0.88rem; }
+    .planet:hover { transform: scale(1.32) !important; z-index: 40; border-color: #fff; box-shadow: 0 0 22px rgba(0,242,254,0.85); }
+    .orbit-s1 .planet { animation-duration: 22s; }
+    .orbit-s2 .planet { animation-duration: 36s; animation-direction: reverse; }
+    .orbit-s3 .planet { animation-duration: 52s; }
   </style>
 </head>
 <body>
@@ -213,7 +294,8 @@
       </a>
       <div class="nav-right">
         <nav class="tabs-nav" aria-label="Ecosystem Universes">
-          <button class="tab-btn active" data-tab="libraries">📚 Libraries (32)</button>
+          <button class="tab-btn active" data-tab="universes">🌌 Universes (4)</button>
+          <button class="tab-btn" data-tab="libraries">📚 Libraries (32)</button>
           <button class="tab-btn" data-tab="mcps">🤖 MCPs (14)</button>
           <button class="tab-btn" data-tab="extensions">🧩 VS Code Extensions (5)</button>
           <button class="tab-btn" data-tab="projects">🚀 Main Projects (2)</button>
@@ -240,8 +322,110 @@
       </div>
     </section>
 
+    <!-- TAB 0: 4 ANIMATED SOLAR SYSTEM UNIVERSES -->
+    <section id="tab-universes" class="tab-panel active">
+      <div class="solar-ctrl-bar">
+        <div>
+          <h2 style="font-size:1.55rem;">4 Gravitational Universes</h2>
+          <p style="color:var(--muted);font-size:0.9rem;">Click any planet to inspect its package, Marketplace page, or platform, or switch tabs for full searchable catalogs.</p>
+        </div>
+        <button type="button" class="solar-ctrl-btn" id="btnToggleOrbits"><i class="fas fa-pause" id="orbitIcon"></i> <span id="orbitBtnText">Pause Orbits</span></button>
+      </div>
+
+      <div class="quad-solar-grid">
+        <!-- Universe 1: Python Libraries -->
+        <div class="solar-universe-wrapper">
+          <span class="universe-badge badge-core-sol"><i class="fas fa-sun"></i> Universe 1 · Libraries</span>
+          <h3 class="universe-title">Python Core Ecosystem (32)</h3>
+          <p class="universe-sub"><code>wpipe</code> as the central Sun coordinating streaming, databases, security, and MLOps.</p>
+          <div class="solar-stage">
+            <a href="https://pypi.org/project/wpipe/" target="_blank" class="solar-sun" title="wpipe"><span class="sun-title">wpipe</span><span class="sun-sub">Central Sun</span></a>
+            <div class="orbit orbit-s1">
+              <a href="https://pypi.org/project/wkafka/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#f97316,#ea580c);"><i class="fas fa-stream"></i><span>wkafka</span></a>
+              <a href="https://pypi.org/project/wredis/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#ef4444,#b91c1c);"><i class="fas fa-bolt"></i><span>wredis</span></a>
+              <a href="https://pypi.org/project/wdecorators/" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#a855f7,#7e22ce);"><i class="fas fa-wand-magic-sparkles"></i><span>wdecor</span></a>
+              <a href="https://pypi.org/project/wpipe-steps/" target="_blank" class="planet" style="right:-27px;background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fas fa-layer-group"></i><span>steps</span></a>
+            </div>
+            <div class="orbit orbit-s2">
+              <a href="https://pypi.org/project/wsqlite/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);"><i class="fas fa-database"></i><span>wsqlite</span></a>
+              <a href="https://pypi.org/project/wpostgresql/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#0284c7,#0369a1);"><i class="fas fa-server"></i><span>wpostgres</span></a>
+              <a href="https://pypi.org/project/wFabricSecurity/" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#10b981,#047857);"><i class="fas fa-shield-alt"></i><span>wfabric</span></a>
+              <a href="https://pypi.org/project/wmongo/" target="_blank" class="planet" style="right:-27px;background:linear-gradient(135deg,#22c55e,#15803d);"><i class="fas fa-leaf"></i><span>wmongo</span></a>
+              <a href="https://pypi.org/project/wmilvus/" target="_blank" class="planet" style="top:28px;right:22px;background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="fas fa-project-diagram"></i><span>wmilvus</span></a>
+              <a href="https://pypi.org/project/wtinydb/" target="_blank" class="planet" style="bottom:28px;left:22px;background:linear-gradient(135deg,#10b981,#059669);"><i class="fas fa-file-code"></i><span>wtinydb</span></a>
+            </div>
+            <div class="orbit orbit-s3">
+              <a href="https://pypi.org/project/wyolo/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fas fa-crosshairs"></i><span>wyolo</span></a>
+              <a href="https://pypi.org/project/wcontainer/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#0ea5e9,#0284c7);"><i class="fab fa-docker"></i><span>container</span></a>
+              <a href="https://pypi.org/project/wclickhouse/" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#eab308,#ca8a04);"><i class="fas fa-chart-line"></i><span>clickhouse</span></a>
+              <a href="https://pypi.org/project/wauth/" target="_blank" class="planet" style="right:-27px;background:linear-gradient(135deg,#6366f1,#4338ca);"><i class="fas fa-key"></i><span>wauth</span></a>
+              <a href="https://pypi.org/project/ProcessAudio/" target="_blank" class="planet" style="top:54px;right:34px;background:linear-gradient(135deg,#14b8a6,#0f766e);"><i class="fas fa-wave-square"></i><span>audio</span></a>
+              <a href="https://pypi.org/project/wsnowflake/" target="_blank" class="planet" style="bottom:54px;left:34px;background:linear-gradient(135deg,#38bdf8,#0284c7);"><i class="fas fa-snowflake"></i><span>snowflake</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Universe 2: FastMCP Servers -->
+        <div class="solar-universe-wrapper">
+          <span class="universe-badge badge-mcp-sol"><i class="fas fa-brain"></i> Universe 2 · FastMCP</span>
+          <h3 class="universe-title">Agentic MCP Constellation (14)</h3>
+          <p class="universe-sub">Official FastMCP servers empowering Claude, Cursor, and Antigravity agents.</p>
+          <div class="solar-stage">
+            <div class="solar-sun mcp-sun"><i class="fas fa-robot" style="font-size:1.3rem;color:#fef08a;"></i><span class="sun-title">AI AGENT</span><span class="sun-sub">MCP HUB</span></div>
+            <div class="orbit orbit-s1" style="border-color:rgba(139,92,246,0.3);">
+              <a href="https://pypi.org/project/wpipe-mcp/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);"><i class="fas fa-project-diagram"></i><span>wpipe-mcp</span></a>
+              <a href="https://pypi.org/project/wyoloservice-mcp/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#ec4899,#db2777);"><i class="fas fa-microchip"></i><span>wyolo-mcp</span></a>
+              <a href="https://pypi.org/project/wredis-mcp/" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#f43f5e,#e11d48);"><i class="fas fa-bolt"></i><span>wredis-mcp</span></a>
+              <a href="https://pypi.org/project/wDVC-mcp/" target="_blank" class="planet" style="right:-27px;background:linear-gradient(135deg,#10b981,#047857);"><i class="fas fa-code-branch"></i><span>wDVC-mcp</span></a>
+            </div>
+            <div class="orbit orbit-s2" style="border-color:rgba(6,182,212,0.3);">
+              <a href="https://pypi.org/project/wpostgresql-mcp/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);"><i class="fas fa-server"></i><span>postgres</span></a>
+              <a href="https://pypi.org/project/wkafka-mcp/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#f97316,#ea580c);"><i class="fas fa-stream"></i><span>kafka</span></a>
+              <a href="https://pypi.org/project/wmilvus-mcp/" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#0ea5e9,#0369a1);"><i class="fas fa-cubes"></i><span>milvus</span></a>
+              <a href="https://pypi.org/project/wsqlite-mcp/" target="_blank" class="planet" style="right:-27px;background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fas fa-database"></i><span>sqlite</span></a>
+              <a href="https://pypi.org/project/wclickhouse-mcp/" target="_blank" class="planet" style="top:28px;left:22px;background:linear-gradient(135deg,#eab308,#ca8a04);"><i class="fas fa-chart-bar"></i><span>clickhouse</span></a>
+              <a href="https://pypi.org/project/wsnowflake-mcp/" target="_blank" class="planet" style="bottom:28px;right:22px;background:linear-gradient(135deg,#38bdf8,#0284c7);"><i class="fas fa-snowflake"></i><span>snowflake</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Universe 3: VS Code Extensions -->
+        <div class="solar-universe-wrapper">
+          <span class="universe-badge badge-ext-sol"><i class="fas fa-puzzle-piece"></i> Universe 3 · VS Code</span>
+          <h3 class="universe-title">VS Code Extensions (5)</h3>
+          <p class="universe-sub">Visual IDEs, database explorers, MLOps suites, and the <strong>wPokemon</strong> developer companion.</p>
+          <div class="solar-stage">
+            <a href="https://marketplace.visualstudio.com/publishers/wpipe" target="_blank" class="solar-sun ext-sun"><i class="fas fa-code" style="font-size:1.3rem;"></i><span class="sun-title">VS CODE</span><span class="sun-sub">wpipe pub</span></a>
+            <div class="orbit orbit-s1" style="border-color:rgba(16,185,129,0.3);">
+              <a href="https://wpokemon.wisrovi.dev/" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#10b981,#059669);"><i class="fas fa-gamepad"></i><span>wPokemon</span></a>
+              <a href="https://marketplace.visualstudio.com/items?itemName=wpipe.wpipe-vscode" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);"><i class="fas fa-tools"></i><span>WPipe Tools</span></a>
+              <a href="https://github.com/wisrovi" target="_blank" class="planet" style="left:-27px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);"><i class="fas fa-project-diagram"></i><span>WPipe IDE</span></a>
+            </div>
+            <div class="orbit orbit-s2" style="border-color:rgba(59,130,246,0.3);">
+              <a href="https://github.com/wisrovi" target="_blank" class="planet" style="top:-27px;background:linear-gradient(135deg,#06b6d4,#0891b2);"><i class="fas fa-database"></i><span>WDatabase</span></a>
+              <a href="https://neuralforge.wisrovi.dev/" target="_blank" class="planet" style="bottom:-27px;background:linear-gradient(135deg,#f59e0b,#d97706);"><i class="fas fa-microchip"></i><span>NeuralForge</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Universe 4: Main Projects -->
+        <div class="solar-universe-wrapper">
+          <span class="universe-badge badge-proj-sol"><i class="fas fa-rocket"></i> Universe 4 · Flagship Platforms</span>
+          <h3 class="universe-title">Main Enterprise Projects (2)</h3>
+          <p class="universe-sub">Full-stack platforms built on the w* ecosystem: <strong>WPipe Studio</strong> &amp; <strong>NeuralForge AI</strong>.</p>
+          <div class="solar-stage">
+            <div class="solar-sun proj-sun"><i class="fas fa-rocket" style="font-size:1.3rem;"></i><span class="sun-title">WISROVI</span><span class="sun-sub">PLATFORMS</span></div>
+            <div class="orbit orbit-s1" style="border-color:rgba(59,130,246,0.35);">
+              <a href="https://pypi.org/project/wpipe/" target="_blank" class="planet" style="top:-27px;width:64px;height:64px;background:linear-gradient(135deg,#6366f1,#4338ca);"><i class="fas fa-diagram-project"></i><span>WPipe Studio</span></a>
+              <a href="https://neuralforge.wisrovi.dev/" target="_blank" class="planet" style="bottom:-27px;width:64px;height:64px;background:linear-gradient(135deg,#f59e0b,#ea580c);"><i class="fas fa-brain"></i><span>NeuralForge</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- TAB 1: PYTHON LIBRARIES -->
-    <section id="tab-libraries" class="tab-panel active">
+    <section id="tab-libraries" class="tab-panel">
       <div class="panel-head">
         <div>
           <h2>Python &amp; Infrastructure Libraries (32)</h2>
@@ -565,6 +749,17 @@
         navigator.clipboard?.writeText(text).catch(() => {});
         document.getElementById('cFeedback').textContent = 'Message copied! Opening LinkedIn...';
         window.open('https://www.linkedin.com/in/wisrovi-rodriguez/', '_blank', 'noopener');
+      });
+
+      // Pause / Resume all 4 Solar System Orbits
+      let orbitsPaused = false;
+      document.getElementById('btnToggleOrbits')?.addEventListener('click', () => {
+        orbitsPaused = !orbitsPaused;
+        document.querySelectorAll('.orbit').forEach(o => o.classList.toggle('paused', orbitsPaused));
+        const txt = document.getElementById('orbitBtnText');
+        const ico = document.getElementById('orbitIcon');
+        if (txt) { txt.textContent = orbitsPaused ? 'Resume Orbits' : 'Pause Orbits'; }
+        if (ico) { ico.className = orbitsPaused ? 'fas fa-play' : 'fas fa-pause'; }
       });
     })();
   </script>

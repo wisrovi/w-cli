@@ -1,107 +1,89 @@
-# Wisrovi Rodriguez - Suite Tecnológica Python
+# Wisrovi Rodriguez — Official Portal & Python Tech Suite
 
-## 🎯 Bienvenido a la Suite de Librerías Profesionales
+## 🎯 Welcome to the Wisrovi Ecosystem
 
-Soy **Wisrovi Rodriguez**, arquitecto de software especializado en crear soluciones innovadoras y de alto rendimiento para Python. He desarrollado una suite completa de **34 herramientas y librerías profesionales** que transforman la forma en que los desarrolladores construyen aplicaciones escalables, seguras y performantes.
+I am **William Steve Rodriguez Villamizar (Wisrovi)**, Principal Software Engineer, AI Solutions Architect, and Ph.D. Candidate. This repository hosts the official portal **[wisrovi.dev](https://wisrovi.dev)**, showcasing the **Wisrovi Suite** (34 tools & PyPI packages, 10 FastMCP AI servers), **5 VS Code extensions**, and **3 flagship platforms**: **WPipe Studio**, **NeuralForge AI (`wyoloservice`)**, and **wOS** (*Binary Universe Operating System*).
 
-### 🔗 [Visita wisrovi.dev](https://wisrovi.dev) - Tu portal de marketing profesional
-
----
-
-## 📊 Suite de Librerías Públicas
-
-| Library Name | Propósito | Descargas | PyPI | Web |
-| :--- | :--- | :--- | :---: | :--- |
-| **WPipe** | Motor de orquestación ultra-rápido | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wpipe?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wpipe) | [📦](https://pypi.org/project/wpipe/) | [wpipe.wisrovi.dev](https://wpipe.wisrovi.dev/) |
-| **WSQLite** | SQLite potenciado empresarial | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wsqlite?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wsqlite) | [📦](https://pypi.org/project/wsqlite/) | [wsqlite.wisrovi.dev](https://wsqlite.wisrovi.dev/) |
-| **WFabricSecurity** | Seguridad distribuida | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wfabricsecurity?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wfabricsecurity) | [📦](https://pypi.org/project/wfabricsecurity/) | [wfabricsecurity.wisrovi.dev](https://wfabricsecurity.wisrovi.dev/) |
-| **WKafka** | Cliente Kafka simplificado | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wkafka?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wkafka) | [📦](https://pypi.org/project/wkafka/) | - |
-| **WPostgreSQL** | Cliente PostgreSQL robusto | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wpostgresql?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wpostgresql) | [📦](https://pypi.org/project/wpostgresql/) | [wpostgresql.wisrovi.dev](https://wpostgresql.wisrovi.dev/) |
-| **ProcessAudio** | Procesamiento de audio profesional | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/ProcessAudio?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/ProcessAudio) | [📦](https://pypi.org/project/ProcessAudio/) | - |
-| **WAuth** | Autenticación moderna | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wauth?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wauth) | [📦](https://pypi.org/project/wauth/) | [wauth.wisrovi.dev](https://wauth.wisrovi.dev/) |
-| **WDecorators** | Suite de decoradores potentes | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wdecorators?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wdecorators) | [📦](https://pypi.org/project/wdecorators/) | - |
-| **WRedis** | Cliente Redis ultra-rápido | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wredis?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wredis) | [📦](https://pypi.org/project/wredis/) | - |
-| **WContainer** | Inyección de dependencias | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wcontainer?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wcontainer) | [📦](https://pypi.org/project/wcontainer/) | - |
-| **WIliUtils** | Caja de herramientas general | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wiliutils?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wiliutils) | [📦](https://pypi.org/project/wiliutils/) | - |
-| **WMongo** | Cliente MongoDB robusto | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wmongo?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wmongo) | [📦](https://pypi.org/project/wmongo/) | - |
-| **WClickHouse** | Driver ClickHouse optimizado | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wclickhouse?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wclickhouse) | [📦](https://pypi.org/project/wclickhouse/) | [wclickhouse.wisrovi.dev](https://wclickhouse.wisrovi.dev/) |
-| **AudioProcessingWisrovi** | Procesamiento avanzado de audio | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/audioProcessingWisrovi?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/audioProcessingWisrovi) | [📦](https://pypi.org/project/audioProcessingWisrovi/) | - |
-| **AudioAugmentation** | Aumentación de datos de audio | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/AudioAugmentation?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/AudioAugmentation) | [📦](https://pypi.org/project/AudioAugmentation/) | - |
-| **WTicket** | Gestor de helpdesk integral | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wticket?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wticket) | [📦](https://pypi.org/project/wticket/) | [wticket.wisrovi.dev](https://wticket.wisrovi.dev/) |
-| **WTinyDB** | Document store ligero & Pydantic mapper | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wtinydb?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wtinydb) | [📦](https://pypi.org/project/wtinydb/) | - |
-| **WMilvus** | Base de datos vectorial & búsqueda semántica | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wmilvus?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wmilvus) | [📦](https://pypi.org/project/wmilvus/) | - |
-| **WMySQL** | Cliente MySQL con pool & Pydantic ORM | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wmysql?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wmysql) | [📦](https://pypi.org/project/wmysql/) | - |
-| **WMariaDB** | MariaDB enterprise connection pooling | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wmariadb?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wmariadb) | [📦](https://pypi.org/project/wmariadb/) | - |
-| **WSnowflake** | Cloud Data Warehouse client & mapper | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wsnowflake?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wsnowflake) | [📦](https://pypi.org/project/wsnowflake/) | - |
-| **WMessenger (wconnect)** | Mensajería asíncrona unificada, WebSockets y colas | [![PyPI Downloads](https://static.pepy.tech/personalized-badge/wconnect?period=total&units=NONE&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/wconnect) | [📦](https://pypi.org/project/wconnect/) | - |
-| **WPipe Studio** | IDE No-Code visual por bloques (Blockly/Scratch) y compilador Python | - | - | [wisrovi.dev#studio](https://wisrovi.dev/#studio) |
+### 🔗 [Visit wisrovi.dev](https://wisrovi.dev) — Official Portal
 
 ---
 
-## 🛠️ Tecnologías y Librerías Relevantes
+## 📊 Flagship Platforms & Public Libraries
 
-El portal web y el ecosistema de herramientas de **wisrovi.dev** se apoyan en un conjunto selecto de tecnologías y librerías clave:
-
-- **WPipe & WPipe Studio**: Motor de ejecución reactiva y orquestación distribuida en Python, junto con su IDE visual No-Code por bloques (Blockly/Scratch) que compila a código Python nativo y microservicios FastAPI.
-- **FastMCP Constellation**: Servidores de protocolo MCP (`wtinydb-mcp`, `wmilvus-mcp`, `wclickhouse-mcp`, `wmariadb-mcp`, `wpipe-mcp`, `wyolo-mcp`, `wredis-mcp`, `wsqlite-mcp`, `wpostgresql-mcp`, `wkafka-mcp`) para conectar herramientas de datos directamente con Claude, Cursor y agentes autónomos.
-- **Motores de Persistencia y Vector Stores**: `WSQLite`, `WPostgreSQL`, `WMilvus`, `WTinyDB`, `WClickHouse`, `WRedis`, `WMySQL`, `WMariaDB`, `WSnowflake`.
-- **Mensajería y Eventos Distribuidos**: `WKafka`, `WMessenger (wconnect)`.
-- **Visión y Audio**: `WYOLO`, `ProcessAudio`, `AudioProcessingWisrovi`, `AudioAugmentation`.
-- **Frontend Interactivo**: HTML5, Vanilla ES6+ sin frameworks pesados, FontAwesome 6, CSS Solar Orbits y Bento Grid responsive.
-- **CI/CD y Despliegue Continuo**: GitHub Actions (`actions/deploy-pages@v4`, `actions/upload-pages-artifact@v3`), GitHub Pages con dominio propio (`wisrovi.dev`) y `.nojekyll`.
+| Project / Library | Purpose | PyPI | Web |
+| :--- | :--- | :---: | :--- |
+| **wOS** | 100% FROM-scratch Linux OS in Rust & Python 3.15.3 (3 editions, 8 Rust crates, 10 REA apps, 15 video demos) | - | [wos.wisrovi.dev](https://wos.wisrovi.dev/) |
+| **WPipe Studio** | Visual No-Code pipeline builder (Blockly/Scratch) & Python compiler | - | [wisrovi.dev/#studio](https://wisrovi.dev/#studio) |
+| **NeuralForge AI (`wyoloservice`)** | Distributed Computer Vision MLOps & Forensic XAI platform | - | [neuralforge.wisrovi.dev](https://neuralforge.wisrovi.dev/) |
+| **WPipe** | High-performance reactive Python pipeline orchestrator (Sync/Async) | [📦](https://pypi.org/project/wpipe/) | [wpipe.wisrovi.dev](https://wpipe.wisrovi.dev/) |
+| **WSQLite** | Enterprise SQLite ORM & WAL persistence | [📦](https://pypi.org/project/wsqlite/) | [wsqlite.wisrovi.dev](https://wsqlite.wisrovi.dev/) |
+| **WFabricSecurity** | Zero-Trust distributed security fabric | [📦](https://pypi.org/project/wfabricsecurity/) | [wfabricsecurity.wisrovi.dev](https://wfabricsecurity.wisrovi.dev/) |
+| **WKafka** | High-throughput declarative Apache Kafka wrapper | [📦](https://pypi.org/project/wkafka/) | - |
+| **WPostgreSQL** | Robust PostgreSQL client & migration toolkit | [📦](https://pypi.org/project/wpostgresql/) | [wpostgresql.wisrovi.dev](https://wpostgresql.wisrovi.dev/) |
+| **WAuth** | Modern authentication & cryptographic toolkit | [📦](https://pypi.org/project/wauth/) | [wauth.wisrovi.dev](https://wauth.wisrovi.dev/) |
+| **WRedis** | Ultra-fast Redis client & queue abstraction | [📦](https://pypi.org/project/wredis/) | - |
+| **WMongo** | Production MongoDB client & mapper | [📦](https://pypi.org/project/wmongo/) | - |
+| **WClickHouse** | Optimized ClickHouse analytical driver | [📦](https://pypi.org/project/wclickhouse/) | [wclickhouse.wisrovi.dev](https://wclickhouse.wisrovi.dev/) |
+| **WMilvus** | Vector database & semantic search client | [📦](https://pypi.org/project/wmilvus/) | - |
+| **WTinyDB** | Lightweight document store & Pydantic mapper | [📦](https://pypi.org/project/wtinydb/) | - |
+| **WMySQL / WMariaDB / WSnowflake** | Enterprise SQL & Cloud Data Warehouse connectors | [📦](https://pypi.org/user/wisrovi/) | - |
+| **ProcessAudio / AudioAugmentation** | Professional audio processing & augmentation | [📦](https://pypi.org/project/ProcessAudio/) | - |
+| **WDecorators / WContainer / WIliUtils** | Decorators, dependency injection & core utilities | [📦](https://pypi.org/project/wdecorators/) | - |
+| **WTicket / WMessenger (`wconnect`)** | Helpdesk management & async WebSocket messaging | [📦](https://pypi.org/project/wticket/) | [wticket.wisrovi.dev](https://wticket.wisrovi.dev/) |
 
 ---
 
-## 🌟 Características Clave
+## 🛠️ Key Technologies and Libraries
 
-✅ **30+ Paquetes PyPI & 34 Herramientas de la Suite** - Arquitectura modular y totalmente integrable  
-✅ **10M+ Descargas** - Confiables y probadas en producción  
-✅ **Open Source MIT** - Código abierto y libre para usar  
-✅ **Performance** - Optimizadas para máxima velocidad y eficiencia  
-✅ **Documentación** - Completa y práctica para cada librería  
+The **[wisrovi.dev](https://wisrovi.dev)** portal and the underlying ecosystem rely on the following core technologies and libraries:
+
+- **wOS (Rust & Python 3.15.3)**: 100% FROM-scratch Linux OS featuring 8 core Rust crates (`wos-init`, `wos-hw`, `wos-cli`, `wos-tui`, `wos-pkg`, `wos-browser`, `wos-desktop`, `wos-sys` via PyO3/maturin), static `musl` Lite edition, and a Web Desktop (`:8899`) with 10 REA apps.
+- **WPipe & WPipe Studio**: Reactive Python pipeline execution engine and its visual Blockly/Scratch No-Code IDE compiling to production Python and FastAPI microservices.
+- **FastMCP Constellation**: Official Model Context Protocol servers (`wpipe-mcp`, `wkafka-mcp`, `wredis-mcp`, `wpostgresql-mcp`, `wsqlite-mcp`, `wmilvus-mcp`, `wclickhouse-mcp`, `wmariadb-mcp`, `wtinydb-mcp`, `wyoloservice-mcp`) enabling autonomous LLM agent workflows.
+- **Persistence & Streaming Connectors**: Corporate `w*` suite (`wsqlite`, `wpostgresql`, `wmilvus`, `wredis`, `wkafka`, `wmongo`, `wclickhouse`, `wmariadb`, `wmysql`, `wsnowflake`, `wtinydb`).
+- **Interactive Frontend**: Semantic HTML5, Vanilla ES6+ JavaScript, bilingual `i18nData` (`EN`/`ES`) runtime switching, FontAwesome 6, CSS Solar Orbits, and responsive Bento Grid layouts.
+- **CI/CD & Hosting**: GitHub Actions (`.github/workflows/deploy.yml` with `actions/deploy-pages@v4`) deploying to GitHub Pages with custom domain `CNAME` (`wisrovi.dev`) and `.nojekyll`.
 
 ---
 
-## 🚀 Comenzar
+## 🚀 Quickstart
 
-Cada librería puede instalarse de forma independiente:
-
-```bash
-pip install wpipe
-pip install wsqlite
-pip install wkafka
-# ... y más
-```
-
-O instala varias de una vez:
+Install any library from the suite independently via PyPI:
 
 ```bash
 pip install wpipe wsqlite wkafka wpostgresql wauth
 ```
 
----
+Or boot **wOS** directly via Docker Compose:
 
-## 📚 Recursos
-
-- **Landing Page**: https://wisrovi.dev
-- **GitHub**: https://github.com/wisrovi
-- **PyPI Profile**: https://pypi.org/user/wisrovi/
+```bash
+git clone https://github.com/wisrovi/wOS.git && cd wOS && docker compose up -d
+```
 
 ---
 
-## 👨‍💻 Sobre Wisrovi Rodriguez
+## 🧪 Running Tests & Validation
 
-Soy un arquitecto de software con pasión por crear herramientas que simplifiquen problemas complejos. Cada librería en esta suite fue diseñada con el principio de **máxima eficiencia, mínima complejidad**.
+This repository primarily hosts the static portal (`index.html`). To validate inline JavaScript syntax and HTML structure locally inside Docker or Python/Node:
 
-Mi objetivo es empoderar a desarrolladores y equipos para construir arquitecturas resilientes, escalables y profesionales sin sacrificar la simplicidad.
-
----
-
-## 📝 Licencia
-
-Todas las librerías están bajo licencia **MIT**. Siéntete libre de usar, modificar y distribuir en tus proyectos.
+```bash
+docker run --rm -v "$(pwd):/workspace" -w /workspace node:20-alpine \
+  node -e "const fs=require('fs'),h=fs.readFileSync('index.html','utf8');[...h.matchAll(/<script>([\s\S]*?)<\/script>/g)].forEach((m,i)=>new Function(m[1]));console.log('JS syntax OK');"
+```
 
 ---
 
-**© 2024-2026 Wisrovi Rodriguez** - Hecho con ❤️ para la comunidad de desarrollo
+## 📚 Resources
 
+- **Official Portal**: [https://wisrovi.dev](https://wisrovi.dev)
+- **wOS Portal & 15 Video Demos**: [https://wos.wisrovi.dev/#videos](https://wos.wisrovi.dev/#videos)
+- **GitHub**: [https://github.com/wisrovi](https://github.com/wisrovi)
+- **PyPI Profile**: [https://pypi.org/user/wisrovi/](https://pypi.org/user/wisrovi/)
+
+---
+
+## 📝 License
+
+All projects and libraries in this ecosystem are released under the **MIT License** (see `LICENSE`).
+
+**© 2024–2026 William Steve Rodriguez Villamizar (Wisrovi)**

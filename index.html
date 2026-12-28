@@ -1995,7 +1995,7 @@
                     <div class="hero-pillar-card">
                         <i class="fas fa-server" style="color: #00f2fe;"></i>
                         <h4 data-i18n="hero_pillar1_title">1. Production Engineering</h4>
-                        <p data-i18n="hero_pillar1_desc">Scalable enterprise MLOps platforms (<strong>wyoloservice / NeuralForgeAI</strong>), GPU Celery queues, and reactive microservices.</p>
+                        <p data-i18n="hero_pillar1_desc">Scalable enterprise MLOps platforms (<strong>wyoloservice / NeuralForgeAI</strong>), GPU Celery queues, and <strong>wOS</strong> (Linux OS FROM scratch in Rust &amp; Python 3.15.3).</p>
                     </div>
                     <div class="hero-pillar-card">
                         <i class="fas fa-sun" style="color: #f59e0b;"></i>
@@ -2252,8 +2252,8 @@
 
                 <div class="solar-universe-wrapper">
                     <span class="universe-badge badge-proj-sol"><i class="fas fa-rocket"></i> <span data-i18n="u_proj_badge">PLATFORMS UNIVERSE</span></span>
-                    <h3 class="universe-title" data-i18n="u_proj_title">Main Enterprise Projects (2)</h3>
-                    <p class="universe-sub" data-i18n="u_proj_desc">Flagship platforms built on the w* ecosystem: <strong>WPipe Studio</strong> &amp; <strong>NeuralForge AI</strong>.</p>
+                    <h3 class="universe-title" data-i18n="u_proj_title">Main Enterprise Projects (3)</h3>
+                    <p class="universe-sub" data-i18n="u_proj_desc">Flagship platforms built on the w* ecosystem: <strong>WPipe Studio</strong>, <strong>NeuralForge AI</strong> &amp; <strong>wOS</strong>.</p>
                     <div class="mcp-universe">
                         <a href="#" onclick="switchSiteTab('projects');return false;" class="mcp-sun proj-sun">
                             <i class="fas fa-rocket"></i>
@@ -2263,6 +2263,7 @@
                         <div class="orbit orbit-mcp-1" style="border-color:rgba(59,130,246,0.35);">
                             <a href="https://wpipe-studio.wisrovi.dev/" target="_blank" class="planet" style="top:-29px;width:66px;height:66px;background:linear-gradient(135deg,#6366f1,#4338ca);"><i class="fas fa-project-diagram"></i><span>WPipe Studio</span></a>
                             <a href="https://neuralforge.wisrovi.dev/" target="_blank" class="planet" style="bottom:-29px;width:66px;height:66px;background:linear-gradient(135deg,#f59e0b,#ea580c);"><i class="fas fa-brain"></i><span>NeuralForge</span></a>
+                            <a href="https://wos.wisrovi.dev/" target="_blank" class="planet" style="right:-29px;top:50%;transform:translateY(-50%);width:66px;height:66px;background:linear-gradient(135deg,#f97316,#00f2fe);"><i class="fas fa-microchip"></i><span>wOS</span></a>
                         </div>
                     </div>
                 </div>
@@ -2562,6 +2563,137 @@ pipeline.set_steps([
                         <i class="fas fa-cloud-arrow-up" style="color: #a855f7;"></i>
                         <div class="node-title" data-i18n="mlops_diag_step6">S3 & MLflow Telemetry</div>
                         <div class="node-sub">:23448 & :23435</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Operating System Section: wOS -->
+    <section class="wos-section site-tab-section" id="wos" data-tab-group="projects" style="padding: 5.5rem 0 6rem; background: radial-gradient(circle at 15% 25%, rgba(249, 115, 22, 0.09) 0%, transparent 55%), radial-gradient(circle at 85% 75%, rgba(0, 242, 254, 0.08) 0%, transparent 55%), linear-gradient(180deg, #080e1e 0%, #050a15 100%); border-top: 1px solid rgba(249, 115, 22, 0.25); border-bottom: 1px solid rgba(0, 242, 254, 0.15); position: relative; overflow: hidden;">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-bottom: 2.5rem;">
+                <div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.85rem;">
+                        <span style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.9rem; border-radius: 99px; background: rgba(249, 115, 22, 0.14); border: 1px solid rgba(249, 115, 22, 0.4); color: #fb923c; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;">
+                            <i class="fas fa-microchip"></i> <span data-i18n="wos_badge_status">v0.1.0 · Active R&amp;D (Pre-Bare-Metal)</span>
+                        </span>
+                        <span style="display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.9rem; border-radius: 99px; background: rgba(0, 242, 254, 0.1); border: 1px solid rgba(0, 242, 254, 0.35); color: #00f2fe; font-size: 0.78rem; font-weight: 700;">
+                            <i class="fas fa-layer-group"></i> <span data-i18n="wos_badge_scratch">100% FROM scratch · Rust &amp; Python 3.15.3</span>
+                        </span>
+                    </div>
+                    <h2 style="font-size: 2.55rem; margin: 0; color: #fff; line-height: 1.15;" data-i18n="wos_title">
+                        wOS: <span style="background: linear-gradient(135deg, #f97316 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Binary Universe Operating System</span>
+                    </h2>
+                    <p style="color: #94a3b8; font-size: 1.05rem; max-width: 780px; margin-top: 0.85rem; line-height: 1.65;" data-i18n="wos_desc">
+                        A deterministic Linux Operating System compiled directly from upstream source code — zero Ubuntu, Debian, or Alpine base layers. Engineered in memory-safe Rust &amp; Python 3.15.3 for real hardware discovery, MLOps, Embedded IoT, and FastMCP autonomous AI agents.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Key Metrics Strip -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; margin-bottom: 2.5rem;">
+                <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(249, 115, 22, 0.28); border-radius: 0.85rem; padding: 1.1rem 1.25rem; text-align: center;">
+                    <div style="font-size: 1.85rem; font-weight: 800; color: #fb923c;">0%</div>
+                    <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;" data-i18n="wos_m1">Legacy Distro Bloat</div>
+                </div>
+                <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(0, 242, 254, 0.25); border-radius: 0.85rem; padding: 1.1rem 1.25rem; text-align: center;">
+                    <div style="font-size: 1.85rem; font-weight: 800; color: #00f2fe;">8</div>
+                    <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;" data-i18n="wos_m2">Core Rust Crates</div>
+                </div>
+                <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 0.85rem; padding: 1.1rem 1.25rem; text-align: center;">
+                    <div style="font-size: 1.85rem; font-weight: 800; color: #34d399;">10</div>
+                    <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;" data-i18n="wos_m3">REA Desktop Apps (:8899)</div>
+                </div>
+                <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(168, 85, 247, 0.28); border-radius: 0.85rem; padding: 1.1rem 1.25rem; text-align: center;">
+                    <div style="font-size: 1.85rem; font-weight: 800; color: #c084fc;">92.4 MB</div>
+                    <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;" data-i18n="wos_m4">Lite Static musl ISO</div>
+                </div>
+                <div style="background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(249, 115, 22, 0.28); border-radius: 0.85rem; padding: 1.1rem 1.25rem; text-align: center;">
+                    <div style="font-size: 1.85rem; font-weight: 800; color: #f97316;">15</div>
+                    <div style="font-size: 0.82rem; color: #94a3b8; margin-top: 0.2rem;" data-i18n="wos_m5">Narrated Video Demos</div>
+                </div>
+            </div>
+
+            <!-- Main 2-Column Showcase -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.25rem; align-items: start;">
+                <!-- Left: Desktop Screenshot + Quickstart + CTAs -->
+                <div>
+                    <div style="border-radius: 1rem; overflow: hidden; border: 1px solid rgba(0, 242, 254, 0.25); background: #090d16; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);">
+                        <div style="display: flex; align-items: center; justify-content: space-between; padding: 0.65rem 1rem; background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.78rem; color: #94a3b8;">
+                            <span><i class="fas fa-desktop" style="color: #00f2fe;"></i> wOS Desktop (:8899) · 10 REA Apps</span>
+                            <a href="https://wos.wisrovi.dev/#gallery" target="_blank" style="color: #00f2fe; text-decoration: none; font-weight: 600;">Gallery →</a>
+                        </div>
+                        <a href="https://wos.wisrovi.dev/#videos" target="_blank" style="display: block;">
+                            <img src="https://wos.wisrovi.dev/assets/01_desktop_annotated.png" alt="wOS Binary Universe Desktop Annotated" loading="lazy" style="width: 100%; height: auto; display: block;">
+                        </a>
+                    </div>
+
+                    <div style="margin-top: 1.25rem; background: #090d16; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 0.75rem; padding: 0.9rem 1.1rem; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: #e2e8f0; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;">
+                        <span style="overflow-x: auto; white-space: nowrap;"><span style="color: #64748b;">$</span> git clone https://github.com/wisrovi/wOS.git &amp;&amp; cd wOS &amp;&amp; <span style="color: #00f2fe;">docker compose up -d</span></span>
+                        <button type="button" class="btn-copy-mini" onclick="copyText('git clone https://github.com/wisrovi/wOS.git && cd wOS && docker compose up -d')" title="Copy Quickstart">
+                            <i class="far fa-copy"></i>
+                        </button>
+                    </div>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.35rem;">
+                        <a href="https://wos.wisrovi.dev/#videos" target="_blank" class="btn btn-primary" style="background: linear-gradient(135deg, #f97316, #ea580c); border: none; box-shadow: 0 0 20px rgba(249, 115, 22, 0.35);">
+                            <i class="fas fa-play-circle"></i> <span data-i18n="wos_btn_videos">Watch 15 Narrated Demos</span>
+                        </a>
+                        <a href="https://wos.wisrovi.dev/" target="_blank" class="btn btn-secondary" style="border-color: rgba(0, 242, 254, 0.4);">
+                            <i class="fas fa-globe"></i> <span data-i18n="wos_btn_portal">Explore wos.wisrovi.dev</span>
+                        </a>
+                        <a href="https://github.com/wisrovi/wOS" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-github"></i> <span data-i18n="wos_btn_github">GitHub Repo</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: 3 Editions + Transparent Terminal + Roadmap -->
+                <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+                    <!-- 3 Editions -->
+                    <div style="background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 1rem; padding: 1.35rem;">
+                        <h4 style="color: #fff; font-size: 1.05rem; margin: 0 0 0.9rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-layer-group" style="color: #00f2fe;"></i> <span data-i18n="wos_editions_title">Three Official Editions</span>
+                        </h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.88rem;">
+                            <div style="padding: 0.7rem 0.9rem; border-radius: 0.65rem; background: rgba(249, 115, 22, 0.08); border: 1px solid rgba(249, 115, 22, 0.25);">
+                                <strong style="color: #fb923c;">wOS Lite</strong> <span style="color: #94a3b8;">(~92.4 MB ISO · SSH :2224)</span> — <span style="color: #cbd5e1;" data-i18n="wos_ed_lite">100% static musl, 0% Python, 0% glibc, wos-tui &amp; wos-hw for Embedded IoT.</span>
+                            </div>
+                            <div style="padding: 0.7rem 0.9rem; border-radius: 0.65rem; background: rgba(0, 242, 254, 0.08); border: 1px solid rgba(0, 242, 254, 0.25);">
+                                <strong style="color: #00f2fe;">wOS Python 3.15</strong> <span style="color: #94a3b8;">(~123.05 MB ISO · SSH :2223)</span> — <span style="color: #cbd5e1;" data-i18n="wos_ed_py">Python 3.15.3 + PyO3 wos_sys bridge, wprotect AES-256-GCM &amp; FastMCP wos-mcp.</span>
+                            </div>
+                            <div style="padding: 0.7rem 0.9rem; border-radius: 0.65rem; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25);">
+                                <strong style="color: #34d399;">wOS Desktop</strong> <span style="color: #94a3b8;">(~415.66 MB ISO · Web :8899)</span> — <span style="color: #cbd5e1;" data-i18n="wos_ed_desk">Full Rust Web Desktop with 10 REA apps, CSRF X-WOS-Token &amp; wOS Store (wos-pkg).</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transparent Terminal Hook -->
+                    <div style="background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 1rem; padding: 1.35rem;">
+                        <h4 style="color: #fff; font-size: 1.05rem; margin: 0 0 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-terminal" style="color: #fb923c;"></i> <span data-i18n="wos_term_title">Ubuntu → wOS Transparent Terminal (Zsh 5.9)</span>
+                        </h4>
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;">
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">ls <span style="color:#00f2fe;">→ eza</span></span>
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">cat <span style="color:#00f2fe;">→ bat</span></span>
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">top <span style="color:#00f2fe;">→ btm</span></span>
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">grep <span style="color:#00f2fe;">→ rg</span></span>
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">du <span style="color:#00f2fe;">→ dust</span></span>
+                            <span style="padding: 0.35rem 0.65rem; border-radius: 0.45rem; background: #090d16; border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;">panel <span style="color:#fb923c;">→ wos-tui</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Public Roadmap -->
+                    <div style="background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 1rem; padding: 1.35rem;">
+                        <h4 style="color: #fff; font-size: 1.05rem; margin: 0 0 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <i class="fas fa-road" style="color: #34d399;"></i> <span data-i18n="wos_roadmap_title">Public Roadmap: Built vs. Next</span>
+                        </h4>
+                        <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.86rem; color: #cbd5e1;">
+                            <li data-i18n="wos_rm_1">✅ <strong>v0.1.0:</strong> 3 Docker/Rootfs editions, 8 Rust crates (<code>wos-init</code>..<code>wos-sys</code>), 10 REA apps, FastMCP &amp; 15 demos.</li>
+                            <li data-i18n="wos_rm_2">🚧 <strong>v0.2.0 (In Progress):</strong> Bare-metal bootable ISO + 20 native agentic OS skills.</li>
+                            <li data-i18n="wos_rm_3">🔭 <strong>v1.0.0:</strong> Native bare-metal cluster execution for <code>wyoloservice</code> &amp; <code>wpipe</code>.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -3188,6 +3320,33 @@ pipeline.set_steps([
                             <a href="#studio" class="btn-copy-mini" style="padding: 0.5rem 0.8rem; height: auto;" title="Detalles de WPipe Studio">
                                 <i class="fas fa-info-circle"></i> Info
                             </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- wOS (Flagship Operating System Card) -->
+                <div class="lib-card" data-cat="mlops" data-search="wos binary universe operating system linux from scratch rust python 3.15 musl pyo3 fastmcp wos-hw wos-tui wos-desktop" id="card-wos" style="border: 1px solid rgba(249, 115, 22, 0.45); background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.14) 0%, #1e293b 70%);">
+                    <div>
+                        <div class="lib-header">
+                            <div class="lib-icon"><i class="fas fa-microchip" style="color: #fb923c;"></i></div>
+                            <div class="lib-header-right">
+                                <span style="background: rgba(249, 115, 22, 0.2); color: #fb923c; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 99px; border: 1px solid rgba(249, 115, 22, 0.35);">v0.1.0 R&amp;D</span>
+                                <span class="lib-type-tag" style="background: rgba(0, 242, 254, 0.15); color: #00f2fe; border: 1px solid rgba(0, 242, 254, 0.35);">RUST OS</span>
+                            </div>
+                        </div>
+                        <h3>wOS</h3>
+                        <p id="libdesc-wos" data-i18n="card_wos_desc">100% FROM-scratch Linux Operating System in Rust &amp; Python 3.15.3 across 3 editions (Lite 92.4 MB musl, Python 3.15 PyO3/FastMCP, and Desktop :8899 with 10 REA apps).</p>
+                    </div>
+                    <div>
+                        <div class="lib-stats">
+                            <div class="lib-stat"><span>8 Crates</span>Rust PID 1</div>
+                            <div class="lib-stat"><span>3 Editions</span>92.4 MB+</div>
+                        </div>
+                        <div class="lib-footer" style="display: flex; gap: 0.5rem;">
+                            <a href="https://wos.wisrovi.dev/#videos" target="_blank" class="btn-pypi" data-i18n="card_wos_videos" style="background: linear-gradient(135deg, #f97316, #ea580c); color: #fff; font-weight: 700; border: none;">
+                                <i class="fas fa-play-circle"></i> 15 Demos
+                            </a>
+                            <a href="https://wos.wisrovi.dev/" target="_blank" class="btn-subweb"><i class="fas fa-globe"></i> Web</a>
                         </div>
                     </div>
                 </div>
@@ -4898,43 +5057,95 @@ pipeline.set_steps([
             if (savedTheme === 'light' || savedTheme === 'dark') {
                 document.documentElement.setAttribute('data-theme', savedTheme);
             }
-            if (typeof translations !== 'undefined') {
-                Object.assign(translations.en, {
+            const targetDict = (typeof i18nData !== 'undefined') ? i18nData : (typeof translations !== 'undefined' ? translations : null);
+            if (targetDict) {
+                Object.assign(targetDict.en, {
                     nav_universes: 'Universes',
                     nav_extensions: 'Extensions',
                     nav_projects: 'Projects',
                     nav_contact: 'Contact',
+                    hero_pillar1_desc: 'Scalable enterprise MLOps platforms (<strong>wyoloservice / NeuralForgeAI</strong>), GPU Celery queues, and <strong>wOS</strong> (Linux OS FROM scratch in Rust &amp; Python 3.15.3).',
                     u_ext_badge: 'VSCODE UNIVERSE',
                     u_ext_title: 'VS Code Extensions (5)',
                     u_ext_desc: 'Visual IDEs, database explorers, MLOps suites, and the wPokemon developer companion.',
                     u_proj_badge: 'PLATFORMS UNIVERSE',
-                    u_proj_title: 'Main Enterprise Projects (2)',
-                    u_proj_desc: 'Flagship platforms built on the w* ecosystem: WPipe Studio & NeuralForge AI.',
+                    u_proj_title: 'Main Enterprise Projects (3)',
+                    u_proj_desc: 'Flagship platforms built on the w* ecosystem: <strong>WPipe Studio</strong>, <strong>NeuralForge AI</strong> &amp; <strong>wOS</strong>.',
                     ext_title: 'VS Code Extensions Ecosystem (5)',
                     ext_desc: 'Developer tools, visual DAG IDEs, multi-database explorers, Vision MLOps suites, and the PixiJS WebGL2 wPokemon companion.',
                     contact_title: 'Contact & Collaboration',
                     contact_desc: 'AI Architecture, Distributed MLOps, Custom FastMCP Tooling, and Scientific Research Collaboration.',
                     contact_form_title: 'Send a Direct Message',
-                    contact_send_btn: 'Copy Message & Open LinkedIn'
+                    contact_send_btn: 'Copy Message & Open LinkedIn',
+                    wos_badge_status: 'v0.1.0 · Active R&amp;D (Pre-Bare-Metal)',
+                    wos_badge_scratch: '100% FROM scratch · Rust &amp; Python 3.15.3',
+                    wos_title: 'wOS: <span style="background: linear-gradient(135deg, #f97316 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Binary Universe Operating System</span>',
+                    wos_desc: 'A deterministic Linux Operating System compiled directly from upstream source code — zero Ubuntu, Debian, or Alpine base layers. Engineered in memory-safe Rust &amp; Python 3.15.3 for real hardware discovery, MLOps, Embedded IoT, and FastMCP autonomous AI agents.',
+                    wos_m1: 'Legacy Distro Bloat',
+                    wos_m2: 'Core Rust Crates',
+                    wos_m3: 'REA Desktop Apps (:8899)',
+                    wos_m4: 'Lite Static musl ISO',
+                    wos_m5: 'Narrated Video Demos',
+                    wos_btn_videos: 'Watch 15 Narrated Demos',
+                    wos_btn_portal: 'Explore wos.wisrovi.dev',
+                    wos_btn_github: 'GitHub Repo',
+                    wos_editions_title: 'Three Official Editions',
+                    wos_ed_lite: '100% static musl, 0% Python, 0% glibc, wos-tui &amp; wos-hw for Embedded IoT.',
+                    wos_ed_py: 'Python 3.15.3 + PyO3 wos_sys bridge, wprotect AES-256-GCM &amp; FastMCP wos-mcp.',
+                    wos_ed_desk: 'Full Rust Web Desktop with 10 REA apps, CSRF X-WOS-Token &amp; wOS Store (wos-pkg).',
+                    wos_term_title: 'Ubuntu → wOS Transparent Terminal (Zsh 5.9)',
+                    wos_roadmap_title: 'Public Roadmap: Built vs. Next',
+                    wos_rm_1: '✅ <strong>v0.1.0:</strong> 3 Docker/Rootfs editions, 8 Rust crates (<code>wos-init</code>..<code>wos-sys</code>), 10 REA apps, FastMCP &amp; 15 demos.',
+                    wos_rm_2: '🚧 <strong>v0.2.0 (In Progress):</strong> Bare-metal bootable ISO + 20 native agentic OS skills.',
+                    wos_rm_3: '🔭 <strong>v1.0.0:</strong> Native bare-metal cluster execution for <code>wyoloservice</code> &amp; <code>wpipe</code>.',
+                    card_wos_desc: '100% FROM-scratch Linux Operating System in Rust &amp; Python 3.15.3 across 3 editions (Lite 92.4 MB musl, Python 3.15 PyO3/FastMCP, and Desktop :8899 with 10 REA apps).',
+                    card_wos_videos: '<i class="fas fa-play-circle"></i> 15 Demos'
                 });
-                Object.assign(translations.es, {
+                Object.assign(targetDict.es, {
                     nav_universes: 'Universos',
                     nav_extensions: 'Extensiones',
                     nav_projects: 'Proyectos',
                     nav_contact: 'Contáctame',
+                    hero_pillar1_desc: 'Plataformas MLOps empresariales escalables (<strong>wyoloservice / NeuralForgeAI</strong>), colas GPU con Celery y <strong>wOS</strong> (SO Linux FROM scratch en Rust y Python 3.15.3).',
                     u_ext_badge: 'UNIVERSO VSCODE',
                     u_ext_title: 'Extensiones de VS Code (5)',
                     u_ext_desc: 'IDEs visuales, exploradores de BD, suites MLOps y la extensión wPokemon.',
                     u_proj_badge: 'UNIVERSO PLATAFORMAS',
-                    u_proj_title: 'Proyectos Principales (2)',
-                    u_proj_desc: 'Plataformas insignia construidas sobre la suite w*: WPipe Studio y NeuralForge AI.',
+                    u_proj_title: 'Proyectos Principales (3)',
+                    u_proj_desc: 'Plataformas insignia construidas sobre la suite w*: <strong>WPipe Studio</strong>, <strong>NeuralForge AI</strong> y <strong>wOS</strong>.',
                     ext_title: 'Ecosistema de Extensiones VS Code (5)',
                     ext_desc: 'Herramientas de desarrollo, IDEs visuales DAG, exploradores multi-BD, suites MLOps y wPokemon en WebGL2.',
                     contact_title: 'Contáctame y Colaboración',
                     contact_desc: 'Arquitectura IA, MLOps Distribuido, Servidores FastMCP a medida e Investigación Científica.',
                     contact_form_title: 'Enviar Mensaje Directo',
-                    contact_send_btn: 'Copiar Mensaje y Abrir LinkedIn'
+                    contact_send_btn: 'Copiar Mensaje y Abrir LinkedIn',
+                    wos_badge_status: 'v0.1.0 · I+D Activo (Pre-Bare-Metal)',
+                    wos_badge_scratch: '100% FROM scratch · Rust y Python 3.15.3',
+                    wos_title: 'wOS: <span style="background: linear-gradient(135deg, #f97316 0%, #00f2fe 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Sistema Operativo Binary Universe</span>',
+                    wos_desc: 'Sistema Operativo Linux determinista compilado directamente desde código fuente upstream — cero capas base de Ubuntu, Debian o Alpine. Diseñado en Rust y Python 3.15.3 para descubrimiento real de hardware, MLOps, IoT embebido y agentes autónomos FastMCP.',
+                    wos_m1: 'Bloatware Heredado',
+                    wos_m2: 'Crates Rust Core',
+                    wos_m3: 'Apps Escritorio REA (:8899)',
+                    wos_m4: 'ISO Lite Static musl',
+                    wos_m5: 'Vídeos Demo Narrados',
+                    wos_btn_videos: 'Ver 15 Demos Narradas',
+                    wos_btn_portal: 'Explorar wos.wisrovi.dev',
+                    wos_btn_github: 'Repo en GitHub',
+                    wos_editions_title: 'Tres Ediciones Oficiales',
+                    wos_ed_lite: '100% static musl, 0% Python, 0% glibc, wos-tui y wos-hw para IoT embebido.',
+                    wos_ed_py: 'Python 3.15.3 + puente PyO3 wos_sys, wprotect AES-256-GCM y FastMCP wos-mcp.',
+                    wos_ed_desk: 'Escritorio Web Rust completo con 10 apps REA, CSRF X-WOS-Token y wOS Store (wos-pkg).',
+                    wos_term_title: 'Terminal Transparente Ubuntu → wOS (Zsh 5.9)',
+                    wos_roadmap_title: 'Roadmap Público: Construido vs. Siguiente',
+                    wos_rm_1: '✅ <strong>v0.1.0:</strong> 3 ediciones Docker/Rootfs, 8 crates Rust (<code>wos-init</code>..<code>wos-sys</code>), 10 apps REA, FastMCP y 15 demos.',
+                    wos_rm_2: '🚧 <strong>v0.2.0 (En Progreso):</strong> ISO booteable bare-metal + 20 skills agénticas nativas de SO.',
+                    wos_rm_3: '🔭 <strong>v1.0.0:</strong> Ejecución nativa en clúster bare-metal para <code>wyoloservice</code> y <code>wpipe</code>.',
+                    card_wos_desc: 'Sistema Operativo Linux 100% FROM-scratch en Rust y Python 3.15.3 en 3 ediciones (Lite 92.4 MB musl, Python 3.15 PyO3/FastMCP y Desktop :8899 con 10 apps REA).',
+                    card_wos_videos: '<i class="fas fa-play-circle"></i> 15 Demos'
                 });
+                if (typeof setLanguage === 'function' && typeof currentLang !== 'undefined') {
+                    setLanguage(currentLang);
+                }
             }
         })();
     </script>

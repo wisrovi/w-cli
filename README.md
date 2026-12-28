@@ -71,6 +71,10 @@ docker run --rm -v "$(pwd):/workspace" -w /workspace node:20-alpine \
   node -e "const fs=require('fs'),h=fs.readFileSync('index.html','utf8');[...h.matchAll(/<script>([\s\S]*?)<\/script>/g)].forEach((m,i)=>new Function(m[1]));console.log('JS syntax OK');"
 ```
 
+## 📌 Maintenance Rule: Real & Synchronized Counts
+
+All numeric counters displayed across `index.html` (Hero metrics, Academic Research stats, `prep_filter_all`, `preprints_toggle_btn`, Footer, and both `i18nData.en` / `i18nData.es`) **must always be updated and match the exact real count** of registered items (`preprintsList.length` and `<tr class="preprint-row">` rows, currently `53`). Never leave stale hardcoded numbers when adding or removing papers or tools. See [`AGENTS.md`](AGENTS.md).
+
 ---
 
 ## 📚 Resources

@@ -1,0 +1,57 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+{\LARGE \textbf{Ph.D. Research Statement}} \\[4pt]
+{\large \textbf{William Steve Rodriguez Villamizar (Wisrovi)}} \\
+M.Sc. in Artificial Intelligence (VIU, Spain) $\cdot$ B.Sc. in Electronic Engineering (UDI, Colombia) \\
+Badajoz, Extremadura, Spain $\cdot$ \texttt{wisrovi.rodriguez@gmail.com} \\
+ORCID: \href{https://orcid.org/0009-0005-0710-1861}{0009-0005-0710-1861} $\cdot$ Portfolio: \url{https://wisrovi.dev} $\cdot$ GitHub: \url{https://github.com/wisrovi}
+
+\hrule
+
+\section*{1. Research Vision}
+Modern machine learning systems are routinely certified on single in-distribution accuracy metrics while failing silently under domain shift, adversarial perturbations, shortcut learning, or non-deterministic runtime environments. My doctoral research bridges \textbf{mathematical trustworthiness in AI} with \textbf{verifiable systems engineering}, focusing on formal guarantees, calibrated uncertainty, and reproducible AI-native execution infrastructure.
+
+\section*{2. Core Doctoral Research Questions}
+\begin{enumerate}[leftmargin=1.4em]
+  \item \textbf{Causal Saliency \& Faithful Explainability (XAI):} How can in-training saliency regularization suppress spurious background shortcuts in real-time object detectors while improving quantitative Deletion/Insertion AUC fidelity without sacrificing inference latency?
+  \item \textbf{Conformal Uncertainty under Domain Shift:} How can epistemic uncertainty decomposition and representation-level shift predictors (e.g., Fr\'echet Inception Distance calibrated via bootstrap intervals) provide distribution-free coverage guarantees before production deployment?
+  \item \textbf{Formal Verification \& AI-Native Systems (LTL + MCP):} How can Linear Temporal Logic (LTL) model checking and deterministic OS-level Model Context Protocol (MCP) contracts eliminate brittle shell-scraping and non-deterministic state transitions in autonomous agentic pipelines?
+\end{enumerate}
+
+\section*{3. Representative Preprints & Software Artifacts (53 Works, 34+ Packages)}
+\begin{tabular}{@{}lp{11.5cm}@{}}
+\toprule
+\textbf{Area} & \textbf{Representative Output \& Verifiable Contribution} \\
+\midrule
+Causal AI & \textit{Causal Saliency Regularization: Mitigating Clever Hans Artifacts in Deep Object Detectors} (Zenodo DOI: \href{https://doi.org/10.5281/zenodo.22716676}{10.5281/zenodo.22716676}). \\
+Uncertainty & \textit{Conformal Prediction and Epistemic Uncertainty Decomposition for Safety-Critical Edge Vision} (Zenodo DOI: \href{https://doi.org/10.5281/zenodo.22716681}{10.5281/zenodo.22716681}). \\
+Verification & \textit{Formal Verification of Agentic MLOps Protocols: Model Checking and Liveness Guarantees in MCP Workflows} (Zenodo DOI: \href{https://doi.org/10.5281/zenodo.22716667}{10.5281/zenodo.22716667}). \\
+Adversarial & \textit{Zero-Shot Diffusion Purification: Stochastic Denoising Defense for YOLO Detectors} (Zenodo DOI: \href{https://doi.org/10.5281/zenodo.22716695}{10.5281/zenodo.22716695}). \\
+AI-Native OS & \textit{Deterministic Hardware Truth for Autonomous AI Agents via Rust, PyO3, and MCP} in \texttt{wOS} (Zenodo DOI: \href{https://doi.org/10.5281/zenodo.25716486}{10.5281/zenodo.25716486}). \\
+Open Source & \texttt{wpipe} (reactive DAG engine), \texttt{wyoloservice2} (distributed MLOps), \texttt{wprotect} (AES-256-GCM \texttt{memfd\_create}), and \texttt{wOS} (zero-base Rust/Python OS). \\
+\bottomrule
+\end{tabular}
+
+\section*{4. Contribution to a Host Research Group}
+Beyond theoretical formulation and empirical benchmarking ($N \ge 30$ reproducible harnesses, zero synthetic data), I bring production-grade systems engineering in Python, Rust, Docker/Kubernetes, and automated verification (\texttt{pytest}, \texttt{cargo test}, CI/CD) to build open-source, citable research artifacts that accelerate group publications and grant deliverables from day one.
+
+\end{document}
